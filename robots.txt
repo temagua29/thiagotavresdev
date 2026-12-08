@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Adicione Sitemap: https://SEU-DOMINIO/sitemap.xml após configurar o domínio.
